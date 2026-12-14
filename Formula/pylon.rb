@@ -1,28 +1,28 @@
 class Pylon < Formula
   desc "Command-line interface for the Pylon API"
   homepage "https://github.com/pylon-labs/pylon-cli"
-  version "0.1.3"
+  version "0.1.4"
   license all_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/pylon-labs/pylon-cli/releases/download/v#{version}/pylon-aarch64-apple-darwin.tar.gz"
-      sha256 "ab637668d2393557968c0dcc79aab268087ef28214d0e878b0d4b633ac17edda"
+      sha256 "0be2919945d39de1cb6e77d96de5114e61c5faeeae33064786d52c594d620211"
     end
     on_intel do
       url "https://github.com/pylon-labs/pylon-cli/releases/download/v#{version}/pylon-x86_64-apple-darwin.tar.gz"
-      sha256 "8ea8d1514c53cb7059d7afbb77e39c32f41dd976591e7b1b9aa1822bff8dfb60"
+      sha256 "2baf481719bedabf5c0f2d73276427940bc256a61cf1553f7b0049c1b783ccd9"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/pylon-labs/pylon-cli/releases/download/v#{version}/pylon-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "fc070bde2b77ab8f2d787639d1aad57c597ec0629faba1ea2ee6b2a105508ff2"
+      sha256 "ac2d5b5f600359c9161d025de65320323f480e61cc37b5b4108fbe6b721af9db"
     end
     on_intel do
       url "https://github.com/pylon-labs/pylon-cli/releases/download/v#{version}/pylon-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "54e81f577015c8f2599d43586ee02ebe46a1d1f025db4bddbae7c5376f9f106a"
+      sha256 "22787319cd1162773f305dc0b351773641939f3df591910866153b84d17fba33"
     end
   end
 
